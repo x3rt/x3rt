@@ -1,25 +1,52 @@
 <div align="center">
-<img src="https://cdn.discordapp.com/banners/131602100332396544/6eed2bec9aaf85a331252029eee7bfdd.webp?size=1024" align="center" style="height: 250px" />
+  <img src="https://img.x3rt.dev/raw/x3rt-banner_2_1-dc.gif" align="center" style="height: 250px" />
 </div>  
 
-### <div align="center">Full-stack freelance developer 🚀</div>
+### <div align="center">I do things...</div>
 
 <div align="center">
 
-💻 Currently working for
-Kurva <a href="https://discord.com/invite/kurva"><img src="https://discordapp.com/api/guilds/1138654087118868552/widget.png?style=shield"></a>
 
-💵 Recently created a <a href="https://ko-fi.com/x3rtdev">ko-fi</a>
+I (a human) mainly use C#. PHP is slowly (luckily) leaving my life.
 
-I develop in C# & PHP for the most part
-</div>  
+Currently working on [SCP: SL](https://store.steampowered.com/app/700330/SCP_Secret_Laboratory/)
+
+
 <p align="center">
   <a href="https://discord.com/invite/kurva">
     <img src="https://discordapp.com/api/guilds/1138654087118868552/widget.png?style=banner2">
   </a>
 </p>
 
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://ko-fi.com/x3rtdev" target="_blank" rel="noopener noreferrer">
+        <div>
+          Throw money at me over on Ko-fi<br>
+          <p></p>
+          <img src="https://storage.ko-fi.com/cdn/brandasset/v2/support_me_on_kofi_badge_dark.png" style="height: 5em;" alt="Support me on Ko-fi">
+        </div>
+      </a>
+    </td>
+  </tr>
+</table>
+
+
+<picture>
+  <img height="200" align="center" src="https://github-stats-extended-snowy.vercel.app/api/wakatime?username=x3rt&custom_title=Time%20spent%20pressing%20keys&langs_count=5&theme=catppuccin_mocha&api_domain=wakapi.x3rt.dev&card_width=400" />
+</picture>
+
+<picture>
+  <img height="200" align="center" src="https://github-stats-extended-snowy.vercel.app/api/top-langs?username=x3rt&layout=compact&langs_count=6&theme=catppuccin_mocha&role=OWNER,ORGANIZATION_MEMBER&custom_title=I%20swear%20I%20know%20more%20than%20just%20C%23&card_width=320" />
+</picture>
+
+</div>  
+
 ##         
+
+
 
 <div align="center">  
 <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
@@ -43,45 +70,21 @@ I develop in C# & PHP for the most part
 <a href="https://unity.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/unity.png" alt="Unity" height="50" /></a>  
 <a href="https://dotnet.microsoft.com/download" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dotnetcore.png" alt=".Net Core" height="50" /></a>  
   
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=x3rt&layout=compact&theme=dark">
-</div>
-
-</div>
-
-
 <br/>  
-
-##         
-
-<br/>  
-<div align="center">
-<a href="https://github.com/x3rt" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://stackoverflow.com/users/x3rt" target="_blank">
-<img src=https://img.shields.io/badge/stackoverflow-%23F28032.svg?&style=for-the-badge&logo=stackoverflow&logoColor=white alt=stackoverflow style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/x3rtdev" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.youtube.com/user/x3rtt" target="_blank">
-<img src=https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white alt=youtube style="margin-bottom: 5px;" />
-</a>  
-</div>  
-
 
 
 ## Github Stats
 
+
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=x3rt&show_icons=true&count_private=true&hide_border=true&theme=dark&hide=stars" align="center" />
-</div>  
+<picture>
+  <img height="150" align="center" src="https://github-stats-extended-snowy.vercel.app/api?username=x3rt&custom_title=I%20don%27t%20use%20GitHub%20anymore&include_all_commits=true&hide=stars&theme=catppuccin_mocha&show_icons=true" />
+</picture>
 
 <br/>  
 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=x3rt&&style=flat-square" align="center" />
+<img src="https://komarev.com/ghpvc/?username=x3rt&&style=flat-square&color=303f49" align="center" />
 </div>  
 
 <div align="center">
@@ -92,3 +95,4 @@ I develop in C# & PHP for the most part
 <br />
 
 ----
+
